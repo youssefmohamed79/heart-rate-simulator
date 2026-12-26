@@ -44,7 +44,7 @@ app/src/main/java/com/resqnow/heartratesimulator/
 
 ## Contributions
 
-The application code was generated with OpenAI Codex. My part was the concept, defining what it should do, and integrating it with ResQNow.
+OpenAI Codex assisted in generating this application. My part was the concept, defining what it should do, and integrating it with ResQNow.
 
 ## Concepts involved
 
